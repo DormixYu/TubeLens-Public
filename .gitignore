@@ -1,0 +1,56 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+desktop/node_modules/
+desktop/dist/
+.ruff_cache/
+
+# Runtime data (videos, subtitles, SQLite DB, exports)
+data/
+!data/.gitkeep
+
+# OS
+.DS_Store
+*.log
+
+# Google desktop OAuth client files
+client_secret*.json
+credentials.json
+
+# Local development and release staging
+/.workbuddy-ai/
+/.release-local/
+/desktop/runtime/
+*.miora
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+cookies*.txt
+*.cookies
+*.sqlite*
+*.db
+*.db-*
+*.dmg
+*.app/
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.srt
+*.ass
+*.vtt
